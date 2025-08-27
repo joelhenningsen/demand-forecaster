@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+.pytest_cache/
+
+# Virtual env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*.parquet
+data/processed/*.feather
+# keep small CSV outputs if you want; otherwise ignore:
+# data/processed/*.csv
+
+# Env / secrets
+.env
